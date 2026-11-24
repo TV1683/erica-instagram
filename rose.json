@@ -2,6 +2,51 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-11-24",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "Richiami di sicurezza ignorati: con la bozza del nuovo Codice della strada (AG 448, artt. 79 e 191) dopo 24 mesi niente revisione né passaggio di proprietà, dopo 48 mesi stop alla circolazione; regole applicabili non prima del 2028, non ancora legge",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "MotorBox 23/11/2026; Automoto.it",
+          "url": "https://www.motorbox.com/auto/magazine/richiami-auto-stop-revisione-vendita-nuovo-codice-strada",
+          "foto": [
+            "5kxiQzdHi9U (Markus Spiske)",
+            "6tYlbu3pE6M (Jakob Rosen)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "B",
+          "argomento": "Batteria o alternatore? I sintomi per capire chi ti lascia a piedi col freddo (avviamento lento, spia batteria accesa in marcia, luci che calano)",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "stagionalità inverno (calendario 12-01)",
+          "riproposta_di": "2026-11-13/A",
+          "foto": [
+            "Q_CJmTlNpAQ (Koons Automotive)",
+            "sk6fOQYIO1o (Cemrecan Yurtman)"
+          ],
+          "scelto": false
+        },
+        {
+          "lettera": "C",
+          "argomento": "Idee regalo di Natale per chi guida: accessori utili per l'inverno e per l'auto (senza prezzi)",
+          "categoria": "generale",
+          "template": "prodotto",
+          "fonte": "calendario: ricorrenza 12-20 (anticipata per i regali); interesse generale assente negli ultimi post",
+          "foto": [
+            "kE19SiUhkDA (Kate Laine)",
+            "qg9cMCaIXJQ (Kate Laine)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-11-20",
       "argomenti": [
         {
@@ -154,7 +199,7 @@
             "nKVkVC0P24U (Madeline Liu)"
           ],
           "scelto": false,
-          "riproposto": 0
+          "riproposto": 1
         },
         {
           "lettera": "B",
