@@ -2,6 +2,53 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-11-27",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "Kit d'emergenza per l'inverno: oltre a triangolo e gilet (obbligatori da usare), cosa tenere in auto col freddo: cavi batteria o avviatore, torcia, guanti, coperta, raschietto",
+          "categoria": "ricambi",
+          "template": "prodotto",
+          "fonte": "alVolante, Kit sicurezza ed emergenza: cosa è obbligatorio (art. 162 CdS); stagionalità inverno (calendario 12-01)",
+          "url": "https://www.alvolante.it/da_sapere/sicurezza/kit-sicurezza-dell-auto-cosa-e-obbligatorio-avere-384433",
+          "foto": [
+            "h6QyYJYAqtw (Lawrence Chismorie)",
+            "IFzPEbs2gHk (Sergio Artnoart)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "B",
+          "argomento": "Additivi carburante: quando servono davvero (auto con molti km, iniettori sporchi, auto ferma a lungo) e quando no",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "calendario: sempreverde additivi carburante; CP Lubrificanti, additivo benzina: quando usarlo",
+          "url": "https://www.cp-lubrificantispeciali.com/additivo-benzina-quando-usarlo-quale-scegliere/",
+          "foto": [
+            "kJCAKWTH6u4 (Wassim Chouak)",
+            "9RvYLfApgdg (Jesse Donoghoe)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "C",
+          "argomento": "Multe più care dal 1° gennaio 2027: salvo nuovo rinvio scatta l'adeguamento all'inflazione sospeso fino al 31/12/2026 dal Milleproroghe (es. divieto di sosta da 42 a 45 euro, stima Asaps)",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "ANSA 21/11/2026 (Asaps); ricontrollato su BusinessOnline: ancora 'salvo nuove proroghe'",
+          "url": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/11/21/asaps-da-gennaio-possibile-aumento-delle-sanzioni-al-codice-della-strada_058ac010-2afc-477d-a7fa-2af31f1c6081.html",
+          "riproposta_di": "2026-11-26/A",
+          "foto": [
+            "THIQJTvXqnQ (Eugenia Pan'kiv)",
+            "hAhFsN1Pcto (Umair Dingmar)"
+          ],
+          "scelto": false
+        }
+      ]
+    },
+    {
       "data": "2026-11-26",
       "argomenti": [
         {
@@ -16,7 +63,7 @@
             "hAhFsN1Pcto (Umair Dingmar)"
           ],
           "scelto": false,
-          "riproposto": 0
+          "riproposto": 1
         },
         {
           "lettera": "B",
