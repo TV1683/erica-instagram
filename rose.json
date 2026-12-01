@@ -2,6 +2,54 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-01",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "Sale sulle strade d'inverno: lava spesso l'auto (anche sottoscocca e passaruota), proteggi la carrozzeria con cera e tieni d'occhio dischi e tubi freno che arrugginiscono prima",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "Motor1, Neve e gelo: lavare l'auto per difenderla dal sale; SicurAuto, lavare l'auto in inverno",
+          "url": "https://it.motor1.com/features/232316/maltempo-e-gelo-come-e-perche-e-bene-lavare-lauto/",
+          "foto": [
+            "JXHN4c5CyUs (Danny Sleeuwenhoek)",
+            "rhpl2A0w4hA (Christopher John)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "B",
+          "argomento": "Patente valida 10 anni fino a 65 anni (oggi solo fino a 50): lo prevede lo schema del nuovo Codice della strada (AG 448), parere della Camera entro il 12/1/2027, effetti non prima del 1° gennaio 2028; chi scade adesso rinnova come sempre",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "Quotidiano Motori; Quotidiano La Voce 01/12/2026",
+          "url": "https://www.quotidianomotori.com/automobili/rinnovo-patente-nuovo-codice-strada/",
+          "foto": [
+            "Zf80cYcxSFA (Emil Kalibradov)",
+            "GSQh3faL_n0 (Wassim Chouak)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "C",
+          "argomento": "Metelli (freni, pompe acqua, componenti motore, Italia) annuncia una joint venture con l'americana US Motor Works e la cinese Taixin per produzione e distribuzione di ricambi aftermarket",
+          "categoria": "settore",
+          "template": "notizia",
+          "fonte": "Inforicambi 30/11/2026",
+          "url": "https://www.inforicambi.it/magazine/lavoro-economia/metelli-us-motor-works-e-taixin-joint-venture-globale-nel-settore-dei-ricambi-auto_1507541.html",
+          "foto": [
+            "fwnTOncjeB0 (The DK Photography)",
+            "WA0XzPqH0i8 (Ronnzy Moto)"
+          ],
+          "nota_foto": "post su un marchio: niente immagine generata; meglio foto ufficiale Metelli o di Francesco",
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-11-27",
       "argomenti": [
         {
