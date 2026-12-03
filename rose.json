@@ -2,6 +2,53 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-03",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "Riscaldamento che soffia aria tiepida o fredda d'inverno: liquido di raffreddamento basso, aria nel circuito o termostato bloccato aperto (lancetta della temperatura che resta bassa); cosa controllare e quando andare dal meccanico",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "Hella Tech World, Sistema di raffreddamento - diagnosi e guasti; Motori.it, Il riscaldamento dell'auto non funziona",
+          "url": "https://www.hella.com/techworld/it/tecnica/raffreddamento-auto/controllo-del-sistema-di-raffreddamento",
+          "foto": [
+            "WO0chm-WyMk (Mark Chan)",
+            "aFDAb1Metm4 (Pau Gomez)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "B",
+          "argomento": "[riproposto dal 27/11] Kit d'emergenza per l'inverno: oltre a triangolo e gilet, cosa tenere in auto col freddo: cavi batteria o avviatore, torcia, guanti, coperta, raschietto",
+          "categoria": "ricambi",
+          "template": "prodotto",
+          "fonte": "alVolante, Kit sicurezza ed emergenza (art. 162 CdS); calendario 12-01",
+          "url": "https://www.alvolante.it/da_sapere/sicurezza/kit-sicurezza-dell-auto-cosa-e-obbligatorio-avere-384433",
+          "foto": [
+            "h6QyYJYAqtw (Lawrence Chismorie)",
+            "IFzPEbs2gHk (Sergio Artnoart)"
+          ],
+          "riproposta_di": "2026-11-27 A",
+          "scelto": false
+        },
+        {
+          "lettera": "C",
+          "argomento": "Autostrada: dal 1° dicembre 2026 il rimborso del pedaggio per i cantieri vale anche sui viaggi che attraversano tratte di più concessionarie (delibera ART 211/2025: fino a 30 km anche senza ritardo, 30-50 km con almeno 10 minuti, oltre 50 km con almeno 15); dal 1° gennaio 2027 domande sulla piattaforma unica Flowais",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "ART comunicato 3/12/2025 e delibera 211/2025; Newsauto 02/12/2026; Virgilio Motori 01/12/2026",
+          "url": "https://www.newsauto.it/notizie/rimborsi-autostrada-flowais-percorsi-multiconcessionario-2026-657902/",
+          "foto": [
+            "P25wpQ8ndl8 (Keszthelyi Timi)",
+            "cxR46yRiJd4 (Quaid Lagan)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-12-01",
       "argomenti": [
         {
@@ -64,7 +111,7 @@
             "IFzPEbs2gHk (Sergio Artnoart)"
           ],
           "scelto": false,
-          "riproposto": 0
+          "riproposto": 1
         },
         {
           "lettera": "B",
