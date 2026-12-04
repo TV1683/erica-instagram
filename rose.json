@@ -2,6 +2,53 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-04",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "Fischio dal motore appena acceso al freddo: spesso è la cinghia servizi (alternatore, pompa acqua, clima) che slitta perché usurata, indurita o poco tesa; perché non va ignorato (batteria che non si ricarica, motore che scalda) e quando passare dal meccanico",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "Hella, Rumori dalla cinghia dei gruppi supplementari; SicurAuto, I rumori sospetti durante la guida",
+          "url": "https://www.sicurauto.it/ricambi-e-accessori/tecnica-e-manutenzione/i-rumori-sospetti-durante-la-guida-come-riconoscerli-e-prevenire-i-guasti/",
+          "foto": [
+            "YM5HPbFvXIU (Parvez AzarQaderi)",
+            "Leqgimt28cM (Konstantin Zolotov)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "B",
+          "argomento": "[riproposto dal 24/11] Idee regalo di Natale per chi guida: accessori utili per l'inverno e per l'auto (senza prezzi)",
+          "categoria": "generale",
+          "template": "prodotto",
+          "fonte": "calendario 12-20 (Natale: idee regalo accessori auto)",
+          "url": "",
+          "foto": [
+            "1wzV1M_ySMM (Anna Spoljar)",
+            "kE19SiUhkDA (Kate Laine)"
+          ],
+          "riproposta_di": "2026-11-24 C",
+          "scelto": false
+        },
+        {
+          "lettera": "C",
+          "argomento": "Revisione auto più cara? Il Governo valuta di portare la tariffa da circa 79 a circa 90 euro (schema di decreto MIT-MEF, ordine del giorno accolto il 5/11): nulla è deciso né c'è una data; intanto i controlli fai-da-te prima della revisione (luci, spazzole, gomme, freni)",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "La Nuova Sardegna 02/12/2026; Automoto.it; Virgilio Motori",
+          "url": "https://www.lanuovasardegna.it/regione/2026/12/02/news/revisione-auto-in-arrivo-l-aumento-delle-tariffe-cosa-cambia-dal-2027-e-quanto-costera-1.100949987",
+          "foto": [
+            "rU_bvNfr8pQ (Mehmet Talha Onuk)",
+            "Hv_gKPOXmwE (KC Shum)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-12-03",
       "argomenti": [
         {
@@ -231,7 +278,7 @@
             "qg9cMCaIXJQ (Kate Laine)"
           ],
           "scelto": false,
-          "riproposto": 0
+          "riproposto": 1
         }
       ]
     },
