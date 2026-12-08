@@ -2,6 +2,53 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-08",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "Settimana bianca: barre portatutto, portasci e box da tetto per portare sci e snowboard fuori dall'abitacolo (carico ben fissato, niente sporgenze oltre i limiti, consumi e altezza da ricordare)",
+          "categoria": "ricambi",
+          "template": "prodotto",
+          "fonte": "Sky TG24 Motori, Portasci auto: come sceglierli e cosa dice il Codice della strada",
+          "url": "https://tg24.sky.it/motori/2025/12/16/portasci-auto-come-scegliere-codice-strada",
+          "foto": [
+            "jvjPIvR7qK4 (Dmitry Kropachev)",
+            "2ur115NhwnQ (Phil Valmedia)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "B",
+          "argomento": "[riproposto dal 24/11 e 4/12] Idee regalo di Natale per chi guida: accessori utili per l'inverno e per l'auto (senza prezzi)",
+          "categoria": "generale",
+          "template": "prodotto",
+          "fonte": "calendario 12-20 (Natale: idee regalo accessori auto)",
+          "url": "",
+          "foto": [
+            "1wzV1M_ySMM (Anna Spoljar)",
+            "kE19SiUhkDA (Kate Laine)"
+          ],
+          "riproposta_di": "2026-11-24 C",
+          "scelto": false
+        },
+        {
+          "lettera": "C",
+          "argomento": "Revisione auto, nuove regole UE (accordo provvisorio Parlamento-Consiglio del 2/12): resta ogni 2 anni dopo i primi 4, chilometri registrati a ogni revisione contro i contachilometri truccati, controlli su ADAS e su auto elettriche e ibride, possibile verifica dei richiami; non ancora in vigore (poi 3 anni per recepirla)",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "Parlamento europeo e Consiglio UE, comunicati 2/12/2026; Newsauto 04/12/2026",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49185/road-safety-deal-to-revise-the-technical-inspections-rules-for-vehicles",
+          "foto": [
+            "WiG43MYuLXg (Bro Takes Photos)",
+            "H7QXY80lfZA (David DINTSH)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-12-04",
       "argomenti": [
         {
@@ -278,7 +325,7 @@
             "qg9cMCaIXJQ (Kate Laine)"
           ],
           "scelto": false,
-          "riproposto": 1
+          "riproposto": 2
         }
       ]
     },
