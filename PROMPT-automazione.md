@@ -89,6 +89,11 @@ Francesco li conferma a mano dal planner. Email di Francesco: francesco@ericaric
     della bozza con la frase "Bozza su Metricool: aprila, controlla e togli la spunta Bozza per
     programmarla alle HH:MM di <giorno>", eventuali problemi. Questo messaggio è il suo avviso di
     approvazione (gli arriva anche come notifica dell'attività).
+13. Se Francesco risponde in chat «pubblicalo» (o «procedi», «ok vai» e simili), vuol dire: togli tu la
+    spunta Bozza. Aggiorna il post con `updateScheduledPost` (`draft: false`, stessa data e ora, stesso
+    contenuto), segna `stato: "programmato"` nel `registro.json` con il nuovo id, fai push e conferma
+    in 1-2 righe che uscirà da solo alle HH:MM di <giorno>. Non anticipare mai l'orario a "subito"
+    se non lo chiede esplicitamente (deciso da Francesco il 10/12/2026).
 
 ## Regole
 - E.RIC.A VENDE ricambi e accessori e dà consigli al banco: NON fa montaggi, installazioni, riparazioni
