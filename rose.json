@@ -2,6 +2,54 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-10",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "Partenze per le feste di Natale: checklist dell'auto prima del viaggio (gomme invernali o catene a bordo, spazzole, lavavetri antigelo, luci, batteria, kit d'emergenza)",
+          "categoria": "ricambi",
+          "template": "prodotto",
+          "fonte": "calendario: ricorrenze 12-01 e 12-20; obbligo catene/gomme invernali dal 15/11",
+          "url": "",
+          "foto": [
+            "Zx6Bq53ShSg (Bobby Thapa)",
+            "S1tm10TcjXo (Zoshua Colah)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "B",
+          "argomento": "Richiami di sicurezza: dal 14 dicembre 2026 parte l'Archivio 24 Mesi del MIT; i costruttori devono inserire i telai delle auto con richiamo grave non eseguito dopo 24 mesi (prima tornata: campagne avviate dal 14/12/2024); come controllare se la propria auto ha un richiamo aperto",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "MIT, circolare n. 37683 del 2/12/2026 (art. 80-bis CdS, decreto direttoriale 589/2025); Motorionline 9/12/2026",
+          "url": "https://www.circolazione-stradale.it/Normativa/Anno-2026/Circolare-20261202_37683-MIT",
+          "foto": [
+            "Kic9zVbFTwg (Tory Hoffman)",
+            "skDfl3anVtM (Tory Hoffman)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "C",
+          "argomento": "Auto cinesi in crescita (Byd quinta marca in Italia a novembre) e i ricambi si adeguano: MANN-FILTER lancia 242 filtri aria, olio, carburante e abitacolo per 133 modelli di oltre 20 marchi cinesi",
+          "categoria": "settore",
+          "template": "notizia",
+          "fonte": "Notiziario Motoristico 3/12/2026; Italia Informa 2/12/2026",
+          "url": "https://www.notiziariomotoristico.com/news/16919/mann-filter-amplia-la-gamma-di-filtri-per-le-auto-cinesi-in-europa",
+          "foto": [
+            "8WAvgm-5yjk (Nazarij Kovalov)",
+            "EBZ6vY4U5gg (Alex Marc Wagner)"
+          ],
+          "nota": "post su un marchio: niente immagine generata, foto ufficiale MANN-FILTER o di Francesco, in alternativa foto generica",
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-12-08",
       "argomenti": [
         {
