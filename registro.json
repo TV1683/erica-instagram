@@ -105,6 +105,20 @@
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7462599&openWithPostUuid=9131831101299245957",
       "didascalia": "posts/2026-11-23-didascalia.txt",
       "nota": "scelto da Francesco dalla rosa del 20/11 (A); immagine generata; isAiGenerated true"
+    },
+    {
+      "data": "2026-12-14",
+      "argomento": "Partenze per le feste di Natale: checklist dell'auto prima del viaggio (gomme invernali o catene, spazzole, lavavetri antigelo, luci, batteria, kit d'emergenza)",
+      "categoria": "ricambi",
+      "template": "prodotto",
+      "foto": "posts/2026-12-14.png",
+      "foto_credito": "Immagine generata con AI (FLUX.1 Krea)",
+      "fonte": "calendario: ricorrenze 12-01 e 12-20; obbligo dotazioni invernali 15/11-15/4",
+      "stato": "bozza",
+      "metricool_id": 461988505,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7462599&openWithPostUuid=-5414262713018987539",
+      "didascalia": "posts/2026-12-14-didascalia.txt",
+      "nota": "scelto da Francesco dalla rosa del 10/12 (A); immagine generata; isAiGenerated true"
     }
   ]
 }
