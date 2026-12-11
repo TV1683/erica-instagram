@@ -2,6 +2,53 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-11",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "Auto ferma durante le feste (ferie, smart working, seconda auto): col freddo la batteria si scarica da sola; mantenitore/caricabatterie intelligente o booster d'avviamento per ripartire a gennaio senza sorprese",
+          "categoria": "ricambi",
+          "template": "prodotto",
+          "fonte": "calendario: ricorrenza 12-01 (inverno: batteria) e 12-20 (feste)",
+          "url": "",
+          "foto": [
+            "Q_CJmTlNpAQ (Koons Automotive)",
+            "NAQ4mLL2X9Y (Newpowa)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "B",
+          "argomento": "[riproposto dal 10/12] Richiami di sicurezza: dal 14 dicembre 2026 parte l'Archivio 24 Mesi del MIT con i telai delle auto con richiamo grave non eseguito dopo 24 mesi; come controllare se la propria auto ha un richiamo aperto",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "MIT, circolare n. 37683 del 2/12/2026; Motorionline 9/12/2026",
+          "url": "https://www.circolazione-stradale.it/Normativa/Anno-2026/Circolare-20261202_37683-MIT",
+          "foto": [
+            "Kic9zVbFTwg (Tory Hoffman)",
+            "skDfl3anVtM (Tory Hoffman)"
+          ],
+          "riproposta_di": "2026-12-10/B",
+          "scelto": false
+        },
+        {
+          "lettera": "C",
+          "argomento": "Liquido freni: assorbe umidità col tempo e perde efficacia; di norma va sostituito ogni 2 anni (vale il libretto della tua auto); segnali: pedale spugnoso o lungo, spia freni, liquido scuro; quale scegliere (DOT 4 e simili, secondo il libretto) e quando rivolgersi al meccanico",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "sempreverde manutenzione freni",
+          "url": "",
+          "foto": [
+            "fwnTOncjeB0 (The DK Photography)",
+            "vJViWkq-klU (Erik Mclean)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-12-10",
       "argomenti": [
         {
@@ -30,7 +77,7 @@
             "skDfl3anVtM (Tory Hoffman)"
           ],
           "scelto": false,
-          "riproposto": 0
+          "riproposto": 1
         },
         {
           "lettera": "C",
