@@ -2,6 +2,53 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-15",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "Auguri di Natale da E.RIC.A e orari del negozio durante le feste (orari da farsi dare da Francesco)",
+          "categoria": "generale",
+          "template": "prodotto",
+          "fonte": "calendario: ricorrenza 12-20 (Natale: auguri e orari)",
+          "url": "",
+          "foto": [
+            "04vqhtX1iV8 (Egor Litvinov)",
+            "vYDX59z8gJQ (Oleg Lukin)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "B",
+          "argomento": "[riproposto dal 10/12 e 11/12] Richiami di sicurezza: dal 14 dicembre 2026 è attivo l'Archivio 24 Mesi del MIT; chi circola con un'auto con richiamo grave non eseguito da oltre 24 mesi rischia multa (173 euro secondo Quattroruote) e sospensione dalla circolazione; come controllare se la propria auto ha un richiamo aperto",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "Quattroruote 11/12/2026; ANSA 14/12/2026; MIT circolare n. 37683 del 2/12/2026",
+          "url": "https://www.quattroruote.it/news/burocrazia/2026/12/11/multe_auto_sottoposte_a_richiamo.html",
+          "foto": [
+            "Kic9zVbFTwg (Tory Hoffman)",
+            "skDfl3anVtM (Tory Hoffman)"
+          ],
+          "riproposta_di": "2026-12-10/B",
+          "scelto": false
+        },
+        {
+          "lettera": "C",
+          "argomento": "Ammortizzatori stanchi: i segnali (auto che ondeggia o 'galleggia' sui dossi, frenata più lunga, gomme consumate a chiazze, perdite d'olio sullo stelo); perché contano per sicurezza e frenata, e quando farli controllare dal meccanico",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "sempreverde manutenzione sospensioni",
+          "url": "",
+          "foto": [
+            "xCL5K4pro7I (Erik Mclean)",
+            "fILglZMbipM (Zoshua Colah)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-12-11",
       "argomenti": [
         {
@@ -77,7 +124,7 @@
             "skDfl3anVtM (Tory Hoffman)"
           ],
           "scelto": false,
-          "riproposto": 1
+          "riproposto": 2
         },
         {
           "lettera": "C",
