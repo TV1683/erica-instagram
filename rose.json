@@ -2,6 +2,53 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-17",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "[riproposto dal 15/12] Auguri di Natale da E.RIC.A e orari del negozio durante le feste (orari da farsi dare da Francesco)",
+          "categoria": "generale",
+          "template": "prodotto",
+          "fonte": "calendario: ricorrenza 12-20 (Natale: auguri e orari)",
+          "url": "",
+          "foto": [
+            "04vqhtX1iV8 (Egor Litvinov)",
+            "vYDX59z8gJQ (Oleg Lukin)"
+          ],
+          "riproposta_di": "2026-12-15/A",
+          "scelto": false
+        },
+        {
+          "lettera": "B",
+          "argomento": "Michelin porta in produzione il 'gemello digitale' delle gomme (Touch Intelligence, accordo con Li Auto annunciato il 16/12): un software stima l'usura del battistrada senza sensori, con gomme di qualsiasi marca; intanto il controllo del battistrada resta a occhio e col misuratore",
+          "categoria": "settore",
+          "template": "notizia",
+          "fonte": "Autoappassionati 16/12/2026",
+          "url": "https://autoappassionati.it/notizie/altro-che-cambi-gomme-fatti-troppo-presto-il-nuovo-sistema-michelin-calcola-lusura-reale-degli-pneumatici",
+          "foto": [
+            "GAh_vhU_K5E (Erik Mclean)",
+            "atQQaZYC4z0 (Leiada Krözjhen)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "C",
+          "argomento": "Spia motore gialla accesa: cosa vuol dire (fissa o lampeggiante), le cause più comuni (tappo carburante, sonda lambda, candele/bobine, sensori) e cosa fare: lettura della centralina dal meccanico, poi il ricambio giusto al banco",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "sempreverde manutenzione",
+          "url": "",
+          "foto": [
+            "DmuHOi56xu8 (Andrew Thongkham)",
+            "SN9IM-sqQII (Aravind Balabhaskar)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-12-15",
       "argomenti": [
         {
@@ -16,7 +63,7 @@
             "vYDX59z8gJQ (Oleg Lukin)"
           ],
           "scelto": false,
-          "riproposto": 0,
+          "riproposto": 1,
           "nota": "Francesco il 15/12: da fare la settimana prossima (servono i suoi orari delle feste)"
         },
         {
