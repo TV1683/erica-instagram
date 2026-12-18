@@ -2,6 +2,53 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-18",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "[riproposto dal 15/12 e 17/12, rinviato da Francesco alla settimana prossima] Auguri di Natale da E.RIC.A e orari del negozio durante le feste (orari da farsi dare da Francesco)",
+          "categoria": "generale",
+          "template": "prodotto",
+          "fonte": "calendario: ricorrenza 12-20 (Natale: auguri e orari)",
+          "url": "",
+          "foto": [
+            "04vqhtX1iV8 (Egor Litvinov)",
+            "vYDX59z8gJQ (Oleg Lukin)"
+          ],
+          "riproposta_di": "2026-12-15/A",
+          "scelto": false
+        },
+        {
+          "lettera": "B",
+          "argomento": "Fumo bianco dallo scarico al mattino freddo: di solito è solo condensa e sparisce in pochi minuti; se resta denso a motore caldo, ha odore dolciastro e cala il liquido di raffreddamento, va fatto controllare subito dal meccanico",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "sempreverde manutenzione inverno",
+          "url": "",
+          "foto": [
+            "Ophn6drYTOw (Patryk Wojcieszak)",
+            "F7suI1v8hck (Artem Makarov)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "C",
+          "argomento": "Gomme usate ferme dai gommisti: CNA denuncia attese fino a 270 giorni per il ritiro degli pneumatici fuori uso, anche se chi compra gomme nuove paga già il contributo ambientale; chiesto un piano straordinario al Ministero dell'Ambiente",
+          "categoria": "settore",
+          "template": "notizia",
+          "fonte": "Pneusnews 17/12/2026 (CNA Gommisti)",
+          "url": "https://pneusnews.it/2026/12/17/cna-gommisti-officine-sommerse-dalle-gomme-usateattese-fino-a-270-giorni-per-il-ritiro/",
+          "foto": [
+            "sKgUrdmkoGA (Kiko Camaclang)",
+            "GriF2uyT5X4 (Kiko Camaclang)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-12-17",
       "argomenti": [
         {
@@ -63,7 +110,7 @@
             "vYDX59z8gJQ (Oleg Lukin)"
           ],
           "scelto": false,
-          "riproposto": 1,
+          "riproposto": 2,
           "nota": "Francesco il 15/12: da fare la settimana prossima (servono i suoi orari delle feste)"
         },
         {
