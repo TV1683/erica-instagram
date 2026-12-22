@@ -2,6 +2,53 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-22",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "[riproposto dal 15/12, rinviato da Francesco a questa settimana] Auguri di Natale da E.RIC.A e orari del negozio durante le feste (orari da farsi dare da Francesco); uscita ideale mercoledì 23/12",
+          "categoria": "generale",
+          "template": "prodotto",
+          "fonte": "calendario: ricorrenza 12-20 (Natale: auguri e orari)",
+          "url": "",
+          "foto": [
+            "04vqhtX1iV8 (Egor Litvinov)",
+            "vYDX59z8gJQ (Oleg Lukin)"
+          ],
+          "riproposta_di": "2026-12-15/A",
+          "scelto": false
+        },
+        {
+          "lettera": "B",
+          "argomento": "Multe stradali ferme anche nel 2027: la bozza del decreto Milleproroghe (in Consiglio dei ministri il 22/12) blocca di nuovo l'aumento legato all'inflazione (circa +6,2% evitato secondo ASAPS); eventuale aggiornamento dal 2028; il testo va poi convertito dal Parlamento entro 60 giorni",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "ANSA 18/12/2026; Euronews 21/12/2026; Motor1 18/12/2026",
+          "url": "http://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/18/bozza-milleproroghe-stop-anche-nel-2027-allaumento-delle-multe-stradali_f30722ba-466d-4acc-82f7-efdfc3343039.html",
+          "foto": [
+            "GZtCOg_KWcc (Pau Ros)",
+            "GdJ0uXK-AW4 (clement proust)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "C",
+          "argomento": "Parabrezza ghiacciato al mattino: raschietto, spray sbrinante e telo copri-parabrezza; mai acqua calda (rischio crepe) né tergicristalli accesi sul ghiaccio (si rovinano le spazzole); lavavetri antigelo nel serbatoio",
+          "categoria": "ricambi",
+          "template": "prodotto",
+          "fonte": "calendario: ricorrenza 12-01 (inverno: raschietto, sbrinatore)",
+          "url": "",
+          "foto": [
+            "zxrg45zhYBA (Jake Nackos)",
+            "3XgMINtCt4Q (Jonathan Cooper)"
+          ],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ]
+    },
+    {
       "data": "2026-12-18",
       "argomenti": [
         {
@@ -110,8 +157,8 @@
             "vYDX59z8gJQ (Oleg Lukin)"
           ],
           "scelto": false,
-          "riproposto": 2,
-          "nota": "Francesco il 15/12: da fare la settimana prossima (servono i suoi orari delle feste)"
+          "riproposto": 3,
+          "nota": "Francesco il 15/12: da fare la settimana prossima (servono i suoi orari delle feste); riproposto il 22/12 perché Francesco lo aveva rinviato a questa settimana"
         },
         {
           "lettera": "B",
