@@ -2,6 +2,45 @@
   "_nota": "Rose di argomenti proposte a Francesco, la più recente in testa. Serve per: (1) la finestra delle notizie, che parte dalla data dell'ultima rosa; (2) riproporre al massimo 1 argomento non scelto se ancora attuale (max 2 volte, campo riproposto). Un argomento scelto ha scelto: true e finisce anche in registro.json.",
   "rose": [
     {
+      "data": "2026-12-24",
+      "argomenti": [
+        {
+          "lettera": "A",
+          "argomento": "[riproposto dal 22/12, aggiornato] Multe stradali ferme anche nel 2027: il 22/12 il Consiglio dei ministri ha approvato il decreto Milleproroghe che blocca per il quinto anno l'adeguamento all'inflazione; il Parlamento lo esaminerà tra gennaio e febbraio",
+          "categoria": "automotive",
+          "template": "notizia",
+          "fonte": "Teleborsa 22/12/2026; Euronews 21/12/2026",
+          "url": "https://www.teleborsa.it/News/2026/12/22/ok-a-decreto-milleproroghe-da-scudo-penale-medici-anche-in-2027-a-multe-congelate-237.html",
+          "foto": [],
+          "riproposta_di": "2026-12-22/B",
+          "scelto": false
+        },
+        {
+          "lettera": "B",
+          "argomento": "Gomme invernali a metà stagione: controlla battistrada (minimo di legge 1,6 mm; sotto i 4 mm le invernali tengono meno su neve e bagnato) e pressione a gomme fredde; misuratore di battistrada e manometro",
+          "categoria": "ricambi",
+          "template": "manutenzione",
+          "fonte": "Codice della strada (battistrada minimo 1,6 mm); obbligo dotazioni invernali 15/11-15/4",
+          "url": "",
+          "foto": [],
+          "scelto": false,
+          "riproposto": 0
+        },
+        {
+          "lettera": "C",
+          "argomento": "Buon 2027 da E.RIC.A: i buoni propositi per l'auto (segnare tagliando, revisione, bollo e assicurazione sul calendario) + orari del negozio tra Capodanno ed Epifania (orari da farsi dare da Francesco)",
+          "categoria": "generale",
+          "template": "prodotto",
+          "fonte": "calendario: ricorrenza 01-10 (buoni propositi, manutenzione programmata)",
+          "url": "",
+          "foto": [],
+          "scelto": false,
+          "riproposto": 0
+        }
+      ],
+      "nota": "connettore Unsplash non raggiungibile il 24/12: nessuna foto di riserva proposta"
+    },
+    {
       "data": "2026-12-22",
       "argomenti": [
         {
@@ -30,7 +69,7 @@
             "GdJ0uXK-AW4 (clement proust)"
           ],
           "scelto": false,
-          "riproposto": 0
+          "riproposto": 1
         },
         {
           "lettera": "C",
